@@ -32,8 +32,9 @@ lib/
 └── widgets/        → Sous-widgets réutilisables (Header, KeywordSearch, ProductsList)
 ```
 ### Schéma de l'architecture
-UI Layer ──── Application Layer ──── Data Layer ──── Domain Layer
 ```
+UI Layer ──── Application Layer ──── Data Layer ──── Domain Layer
+
 │
 
 ┌───────────┼────────────────┐
